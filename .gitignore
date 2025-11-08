@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.venv*/
+.env.*
+data/storage/
+postgres-data/
+.mypy_cache/
+.pytest_cache/
+.cache/
+.DS_Store
